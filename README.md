@@ -126,8 +126,3 @@ This project is actively being developed. The current focus is on understanding 
 
 Authentication, database integration and additional application features are planned for future development.
 
----
-
-**Author:** Kashish Malhotra
-
-**GitHub:** [Kashish-Malhotra](https://github.com/Kashish-Malhotra)
